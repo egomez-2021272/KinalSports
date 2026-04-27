@@ -1,39 +1,40 @@
 //define las rutas de mi app
-import { Routes, Route } from "react-router-dom"
-import { AuthPage } from "../../features/auth/pages/AuthPage.jsx" //import desustructurada, dentro de llaves, porque es una exportacion nombrada
-import { DashboardPage } from "../layout/DashboardPage.jsx"
-import { ProtectedRoutes } from "./ProtectedRoutes.jsx"
-import { UnauthorizedPage } from "../../features/auth/pages/UnauthorizedPage.jsx"
-import { Reservations } from "../../features/reservations/components/Reservations.jsx"
-import { Users } from "../../features/users/components/Users.jsx"
-import { Fields } from "../../features/fields/components/Fields.jsx"
-import { Tournaments } from "../../features/tournaments/components/Tournaments.jsx"
-import { RoleGuard } from "./RoleGuard.jsx"
-import { Teams } from "../../features/teams/components/Teams.jsx"
+import { Routes, Route } from 'react-router-dom';
+import { AuthPage } from '../../features/auth/pages/AuthPage.jsx'; //import desustructurada, dentro de llaves, porque es una exportacion nombrada
+import { DashboardPage } from '../layout/DashboardPage.jsx';
+import { VerifyEmailPage } from '../../features/auth/pages/VerifyEmailPage.jsx';
+import { ProtectedRoutes } from './ProtectedRoutes.jsx';
+import { UnauthorizedPage } from '../../features/auth/pages/UnauthorizedPage.jsx';
+import { Reservations } from '../../features/reservations/components/Reservations.jsx';
+import { Users } from '../../features/users/components/Users.jsx';
+import { Fields } from '../../features/fields/components/Fields.jsx';
+import { Tournaments } from '../../features/tournaments/components/Tournaments.jsx';
+import { RoleGuard } from './RoleGuard.jsx';
+import { Teams } from '../../features/teams/components/Teams.jsx';
+
 
 export const AppRoutes = () => {
   return (
     <Routes>
-        <Route path="/" element={<AuthPage />}/>
-        <Route path="/unauthorized" element={<UnauthorizedPage />} />
-        <Route
-          path="/dashboard/*"
-          element={
-            <ProtectedRoutes>
-              <RoleGuard allowedRoles={["ADMIN_ROLE"]}>
-                <DashboardPage />
-              </RoleGuard>
-            </ProtectedRoutes>
-          }
-        >
-          <Route path="fields" element={<Fields />}/>
-          <Route path="teams" element={<Teams />}/>
-          <Route path="reservations" element={<Reservations />}/>
-          <Route path="tournaments" element={<Tournaments />}/>
-          <Route path="users" element={<Users />}/>
-        </Route>
-          
-
+      <Route path='/' element={<AuthPage />} />
+      <Route path='/unauthorized' element={<UnauthorizedPage />} />
+      <Route path='/verify-email' element={<VerifyEmailPage/>} />
+      <Route
+        path='/dashboard/*'
+        element={
+          <ProtectedRoutes>
+            <RoleGuard allowedRoles={['ADMIN_ROLE']}>
+              <DashboardPage />
+            </RoleGuard>
+          </ProtectedRoutes>
+        }
+      >
+        <Route path='fields' element={<Fields />} />
+        <Route path='teams' element={<Teams />} />
+        <Route path='reservations' element={<Reservations />} />
+        <Route path='tournaments' element={<Tournaments />} />
+        <Route path='users' element={<Users />} />
+      </Route>
     </Routes>
-  )
-}
+  );
+};
