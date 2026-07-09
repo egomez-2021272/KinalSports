@@ -1,7 +1,5 @@
-import axios from 'axios';
 import { axiosAdmin } from './api';
 
-//funcion que va a traer la informacion
 export const getFields = async () => {
   return await axiosAdmin.get('/fields');
 };
