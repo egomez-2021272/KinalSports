@@ -1,0 +1,36 @@
+[2026-06-08 20:51:13 INF] Verificando conexión a la base de datos... {"SourceContext":"Program"}
+[2026-06-08 20:51:19 ERR] Ocurrió un error al inicializar la base de datos {"SourceContext":"Program"}
+Npgsql.NpgsqlException (0x80004005): Failed to connect to 127.0.0.1:5435
+ ---> System.Net.Sockets.SocketException (10061): No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at Npgsql.TaskTimeoutAndCancellation.ExecuteAsync(Func`2 getTaskFunc, NpgsqlTimeout timeout, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.ConnectAsync(NpgsqlTimeout timeout, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.ConnectAsync(NpgsqlTimeout timeout, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.RawOpen(SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.<Open>g__OpenCore|214_1(NpgsqlConnector conn, SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.<Open>g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlDatabaseCreator.Exists(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlDatabaseCreator.Exists(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabaseCreator.EnsureCreatedAsync(CancellationToken cancellationToken)
+   at Program.<Main>$(String[] args) in C:\Users\rgome\Documents\IN6AM\KinalSports\authenthication-service\auth-service\src\AuthService.Api\Program.cs:line 131
+[2026-06-08 21:04:57 INF] Verificando conexión a la base de datos... {"SourceContext":"Program"}
+[2026-06-08 21:04:58 INF] Base de datos lista. Ejecutando datos semilla... {"SourceContext":"Program"}
+[2026-06-08 21:04:59 INF] Inicialización de base de datos completada exitosamente {"SourceContext":"Program"}
+[2026-06-08 21:05:00 INF] API de AuthService está ejecutándose en http://localhost:5269. Endpoint de salud: http://localhost:5269/api/v1/health {"SourceContext":"Program"}
+[2026-06-08 21:06:09 INF] HTTP OPTIONS /api/v1/auth/login responded 204 in 25.6443 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM5QG72EHP3:00000001","ConnectionId":"0HNM5QG72EHP3"}
+[2026-06-08 21:06:11 INF] User login succeeded {"EventId":{"Id":1002,"Name":"LogUserLoggedIn"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"f32a9e6d-782c-49b2-a6e3-145285b7a258","ActionName":"AuthService.Api.Controllers.AuthController.Login (AuthService.Api)","RequestId":"0HNM5QG72EHP3:00000002","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM5QG72EHP3"}
+[2026-06-08 21:06:11 INF] HTTP POST /api/v1/auth/login responded 200 in 2027.0516 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM5QG72EHP3:00000002","ConnectionId":"0HNM5QG72EHP3"}
+[2026-06-08 21:06:16 INF] HTTP OPTIONS /api/v1/auth/users responded 204 in 1.4371 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM5QG72EHP3:00000003","ConnectionId":"0HNM5QG72EHP3"}
+[2026-06-08 21:06:16 INF] HTTP GET /api/v1/auth/users responded 200 in 414.4934 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM5QG72EHP3:00000004","ConnectionId":"0HNM5QG72EHP3"}
+[2026-06-08 21:32:37 INF] HTTP OPTIONS /api/v1/auth/login responded 204 in 8.5911 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM5QG72EHP4:00000001","ConnectionId":"0HNM5QG72EHP4"}
+[2026-06-08 21:32:37 INF] User login succeeded {"EventId":{"Id":1002,"Name":"LogUserLoggedIn"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"f32a9e6d-782c-49b2-a6e3-145285b7a258","ActionName":"AuthService.Api.Controllers.AuthController.Login (AuthService.Api)","RequestId":"0HNM5QG72EHP4:00000002","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM5QG72EHP4"}
+[2026-06-08 21:32:37 INF] HTTP POST /api/v1/auth/login responded 200 in 585.0274 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM5QG72EHP4:00000002","ConnectionId":"0HNM5QG72EHP4"}
+[2026-06-08 21:32:39 INF] HTTP OPTIONS /api/v1/auth/users responded 204 in 0.1680 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM5QG72EHP4:00000003","ConnectionId":"0HNM5QG72EHP4"}
+[2026-06-08 21:32:39 INF] HTTP GET /api/v1/auth/users responded 200 in 33.5904 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM5QG72EHP4:00000004","ConnectionId":"0HNM5QG72EHP4"}

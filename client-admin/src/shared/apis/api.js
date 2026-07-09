@@ -1,8 +1,7 @@
 import axios from 'axios';
 import { useAuthStore } from '../../features/auth/store/authStore.js';
 
-//crear instancias de axios para cada servicio
-//timeout tiempo de espera para la respuesta del servidor
+//Crear instancias de axios para cada servicio
 const axiosAuth = axios.create({
   baseURL: import.meta.env.VITE_AUTH_URL,
   timeout: 5000,
@@ -18,8 +17,7 @@ const axiosAdmin = axios.create({
     'Content-Type': 'application/json',
   },
 });
-
-//interceptor de auth
+// interceptores para adjuntar token a peticiones
 axiosAuth.interceptors.request.use((config) => {
   config._axiosClient = 'auth';
   const token = useAuthStore.getState().token;
@@ -29,20 +27,15 @@ axiosAuth.interceptors.request.use((config) => {
   return config;
 });
 
-//adjuntarlo en la peticion por medio de axios
-// interceptar el request, obtenerlo en el store y asignarlo en el store y authorization
 axiosAdmin.interceptors.request.use((config) => {
   config._axiosClient = 'admin';
   const token = useAuthStore.getState().token;
   if (token) {
-    // si tiene una carga valida
     config.headers.Authorization = `Bearer ${token}`;
   }
   return config;
 });
-
-//logica refeshr token
-
+// lógica de refreshtoken
 let _isRefreshing = false;
 let failedQueue = [];
 
@@ -120,6 +113,5 @@ axiosAuth.interceptors.response.use((res) => res, handleRefreshToken);
 
 axiosAdmin.interceptors.response.use((res) => res, handleRefreshToken);
 
-//exportar las instancias para usarlas en los servicios
 export { axiosAuth, axiosAdmin };
 export { handleRefreshToken };

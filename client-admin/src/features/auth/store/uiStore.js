@@ -1,15 +1,14 @@
-import { create } from 'zustand';
+import { create } from "zustand";
 
 export const useUIStore = create((set) => ({
   modal: null,
   confirm: null,
 
-  openModal: (tittle, message, onClose) =>
+  openModal: (title, message, onClose) =>
     set({
-      modal: { tittle, message, onClose },
+      modal: { title, message, onClose },
     }),
-
-  closeModal: () => ({ modal: null }),
+  closeModal: () => set({ modal: null }),
 
   openConfirm: ({ title, message, onConfirm, onCancel }) =>
     set({

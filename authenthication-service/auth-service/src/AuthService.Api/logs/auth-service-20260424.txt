@@ -1,0 +1,256 @@
+[2026-04-24 07:59:29 INF] Verificando conexión a la base de datos... {"SourceContext":"Program"}
+[2026-04-24 07:59:29 INF] Base de datos lista. Ejecutando datos semilla... {"SourceContext":"Program"}
+[2026-04-24 07:59:29 INF] Inicialización de base de datos completada exitosamente {"SourceContext":"Program"}
+[2026-04-24 07:59:29 INF] API de AuthService está ejecutándose en http://localhost:5269. Endpoint de salud: http://localhost:5269/api/v1/health {"SourceContext":"Program"}
+[2026-04-24 08:00:57 INF] HTTP OPTIONS /api/v1/auth/login responded 204 in 4.0488 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1U6:00000001","ConnectionId":"0HNL217K7J1U6"}
+[2026-04-24 08:00:57 INF] User login succeeded {"EventId":{"Id":1002,"Name":"LogUserLoggedIn"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"1e5be367-3e5d-47ce-a29a-2848acda206e","ActionName":"AuthService.Api.Controllers.AuthController.Login (AuthService.Api)","RequestId":"0HNL217K7J1U6:00000002","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNL217K7J1U6"}
+[2026-04-24 08:00:58 INF] HTTP POST /api/v1/auth/login responded 200 in 770.7738 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1U6:00000002","ConnectionId":"0HNL217K7J1U6"}
+[2026-04-24 08:19:31 INF] HTTP OPTIONS /api/v1/auth/login responded 204 in 0.3911 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1U7:00000001","ConnectionId":"0HNL217K7J1U7"}
+[2026-04-24 08:19:31 INF] User login succeeded {"EventId":{"Id":1002,"Name":"LogUserLoggedIn"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"1e5be367-3e5d-47ce-a29a-2848acda206e","ActionName":"AuthService.Api.Controllers.AuthController.Login (AuthService.Api)","RequestId":"0HNL217K7J1U7:00000002","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNL217K7J1U7"}
+[2026-04-24 08:19:31 INF] HTTP POST /api/v1/auth/login responded 200 in 307.7366 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1U7:00000002","ConnectionId":"0HNL217K7J1U7"}
+[2026-04-24 08:43:18 INF] HTTP GET /api/v1/auth/users responded 401 in 5.6087 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1U8:00000001","ConnectionId":"0HNL217K7J1U8"}
+[2026-04-24 08:43:18 INF] HTTP OPTIONS /api/v1/auth/refresh responded 204 in 0.0617 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1U8:00000002","ConnectionId":"0HNL217K7J1U8"}
+[2026-04-24 08:43:18 INF] HTTP POST /api/v1/auth/refresh responded 200 in 53.5250 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1U8:00000003","ConnectionId":"0HNL217K7J1U8"}
+[2026-04-24 08:43:18 INF] HTTP OPTIONS /api/v1/auth/users responded 204 in 0.0525 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1U8:00000004","ConnectionId":"0HNL217K7J1U8"}
+[2026-04-24 08:43:18 INF] HTTP GET /api/v1/auth/users responded 200 in 78.4628 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1U8:00000005","ConnectionId":"0HNL217K7J1U8"}
+[2026-04-24 08:43:28 INF] HTTP GET /api/v1/auth/users responded 401 in 1.1700 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1U8:00000006","ConnectionId":"0HNL217K7J1U8"}
+[2026-04-24 08:43:28 INF] HTTP POST /api/v1/auth/refresh responded 200 in 8.2976 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1U8:00000007","ConnectionId":"0HNL217K7J1U8"}
+[2026-04-24 08:43:28 INF] HTTP GET /api/v1/auth/users responded 200 in 3.8995 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1U8:00000008","ConnectionId":"0HNL217K7J1U8"}
+[2026-04-24 08:46:29 INF] HTTP GET /api/v1/auth/users responded 401 in 0.3193 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1U9:00000001","ConnectionId":"0HNL217K7J1U9"}
+[2026-04-24 08:46:29 INF] HTTP POST /api/v1/auth/refresh responded 200 in 12.3562 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1U9:00000002","ConnectionId":"0HNL217K7J1U9"}
+[2026-04-24 08:46:29 INF] HTTP GET /api/v1/auth/users responded 200 in 3.8979 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1U9:00000003","ConnectionId":"0HNL217K7J1U9"}
+[2026-04-24 08:46:43 INF] HTTP GET /api/v1/auth/users responded 401 in 0.2783 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1U9:00000004","ConnectionId":"0HNL217K7J1U9"}
+[2026-04-24 08:46:43 INF] HTTP POST /api/v1/auth/refresh responded 200 in 13.0924 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1U9:00000005","ConnectionId":"0HNL217K7J1U9"}
+[2026-04-24 08:46:43 INF] HTTP GET /api/v1/auth/users responded 200 in 3.5741 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1U9:00000006","ConnectionId":"0HNL217K7J1U9"}
+[2026-04-24 09:15:24 INF] HTTP OPTIONS /api/v1/auth/users responded 204 in 0.0679 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000001","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:15:24 INF] HTTP GET /api/v1/auth/users responded 401 in 4.0421 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000002","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:15:24 INF] HTTP OPTIONS /api/v1/auth/refresh responded 204 in 0.1813 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000003","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:15:24 INF] HTTP POST /api/v1/auth/refresh responded 200 in 14.3136 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000004","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:15:24 INF] HTTP GET /api/v1/auth/users responded 200 in 2.2639 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000005","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:15:35 INF] HTTP GET /api/v1/auth/users responded 200 in 3.1813 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000006","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:16:32 INF] HTTP GET /api/v1/auth/users responded 200 in 3.4612 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000007","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:16:37 INF] HTTP GET /api/v1/auth/users responded 200 in 5.6000 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000008","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:16:41 INF] HTTP GET /api/v1/auth/users responded 200 in 5.3343 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000009","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:16:45 INF] HTTP GET /api/v1/auth/users responded 200 in 3.8025 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000000A","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:16:53 INF] HTTP GET /api/v1/auth/users responded 200 in 2.8000 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000000B","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:17:00 INF] HTTP GET /api/v1/auth/users responded 429 in 1.1162 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000000C","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:17:03 INF] HTTP GET /api/v1/auth/users responded 429 in 0.2692 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000000D","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:17:07 INF] HTTP GET /api/v1/auth/users responded 429 in 0.1772 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000000E","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:17:12 INF] HTTP GET /api/v1/auth/users responded 429 in 0.2356 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000000F","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:17:20 INF] HTTP GET /api/v1/auth/users responded 429 in 0.1088 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000010","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:17:25 INF] HTTP GET /api/v1/auth/users responded 200 in 3.5306 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000011","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:17:29 INF] HTTP GET /api/v1/auth/users responded 200 in 4.9509 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000012","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:17:31 INF] HTTP GET /api/v1/auth/users responded 200 in 3.2439 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000013","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:17:35 INF] HTTP GET /api/v1/auth/users responded 200 in 3.2342 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000014","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:17:50 INF] HTTP GET /api/v1/auth/users responded 200 in 3.0880 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000015","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:17:52 INF] HTTP GET /api/v1/auth/users responded 429 in 0.3548 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000016","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:18:06 INF] HTTP GET /api/v1/auth/users responded 429 in 0.0961 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000017","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:18:09 INF] HTTP GET /api/v1/auth/users responded 429 in 0.1287 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000018","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:18:10 INF] HTTP GET /api/v1/auth/users responded 429 in 0.0794 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000019","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:18:19 INF] HTTP GET /api/v1/auth/users responded 429 in 0.0798 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000001A","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:18:23 INF] HTTP GET /api/v1/auth/users responded 429 in 0.0732 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000001B","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:18:26 INF] HTTP GET /api/v1/auth/users responded 200 in 3.3218 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000001C","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:18:29 INF] HTTP GET /api/v1/auth/users responded 200 in 5.7693 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000001D","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:19:01 INF] HTTP GET /api/v1/auth/users responded 200 in 3.2714 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000001E","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:20:07 INF] HTTP GET /api/v1/auth/users responded 200 in 3.4729 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000001F","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:20:42 INF] HTTP GET /api/v1/auth/users responded 200 in 8.9884 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000020","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:20:45 INF] HTTP GET /api/v1/auth/users responded 200 in 2.8461 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000021","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:20:47 INF] HTTP GET /api/v1/auth/users responded 200 in 5.0701 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000022","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:21:11 INF] HTTP GET /api/v1/auth/users responded 200 in 2.8312 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000023","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:21:14 INF] HTTP GET /api/v1/auth/users responded 200 in 2.3693 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000024","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:21:16 INF] HTTP GET /api/v1/auth/users responded 200 in 3.2082 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000025","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:21:19 INF] HTTP GET /api/v1/auth/users responded 200 in 5.8950 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000026","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:21:22 INF] HTTP GET /api/v1/auth/users responded 200 in 3.0671 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000027","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:22:27 INF] HTTP GET /api/v1/auth/users responded 200 in 3.7822 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000028","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:22:49 INF] HTTP GET /api/v1/auth/users responded 200 in 2.8286 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000029","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:22:52 INF] HTTP GET /api/v1/auth/users responded 200 in 2.4119 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000002A","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:23:09 INF] HTTP GET /api/v1/auth/users responded 200 in 2.6786 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000002B","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:23:56 INF] HTTP GET /api/v1/auth/users responded 200 in 2.9889 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000002C","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:23:58 INF] HTTP GET /api/v1/auth/users responded 200 in 2.9536 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000002D","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:24:07 INF] HTTP GET /api/v1/auth/users responded 200 in 3.1229 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000002E","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:24:30 INF] HTTP GET /api/v1/auth/users responded 200 in 2.3750 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000002F","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:24:36 INF] HTTP GET /api/v1/auth/users responded 200 in 3.1299 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000030","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:24:44 INF] HTTP GET /api/v1/auth/users responded 429 in 0.1392 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000031","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:24:55 INF] HTTP GET /api/v1/auth/users responded 429 in 0.0919 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000032","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:24:56 INF] HTTP GET /api/v1/auth/users responded 200 in 2.9411 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000033","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:25:00 INF] HTTP GET /api/v1/auth/users responded 200 in 3.4297 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000034","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:25:02 INF] HTTP GET /api/v1/auth/users responded 200 in 2.5368 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000035","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:25:13 INF] HTTP GET /api/v1/auth/users responded 200 in 3.9369 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000036","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:25:15 INF] HTTP GET /api/v1/auth/users responded 200 in 2.6997 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000037","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:25:29 INF] HTTP OPTIONS /api/v1/auth/users responded 204 in 0.2876 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000038","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:25:29 INF] HTTP GET /api/v1/auth/users responded 429 in 0.0774 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000039","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:25:38 INF] HTTP GET /api/v1/auth/users responded 429 in 0.0925 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000003A","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:25:43 INF] HTTP GET /api/v1/auth/users responded 429 in 0.1737 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000003B","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:25:44 INF] HTTP GET /api/v1/auth/users responded 429 in 0.0880 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000003C","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:25:48 INF] HTTP GET /api/v1/auth/users responded 429 in 0.0747 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000003D","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:25:53 INF] HTTP GET /api/v1/auth/users responded 429 in 0.1533 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000003E","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:25:59 INF] HTTP GET /api/v1/auth/users responded 200 in 9.2894 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:0000003F","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:26:02 INF] HTTP GET /api/v1/auth/users responded 200 in 3.8469 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000040","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:26:48 INF] HTTP GET /api/v1/auth/users responded 200 in 2.6594 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000041","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:26:57 INF] HTTP GET /api/v1/auth/users responded 200 in 3.3324 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000042","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:26:59 INF] HTTP GET /api/v1/auth/users responded 200 in 2.4258 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000043","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 09:27:08 INF] HTTP GET /api/v1/auth/users responded 200 in 3.9243 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UA:00000044","ConnectionId":"0HNL217K7J1UA"}
+[2026-04-24 10:11:52 INF] HTTP OPTIONS /api/v1/auth/refresh responded 204 in 0.0721 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UB:00000001","ConnectionId":"0HNL217K7J1UB"}
+[2026-04-24 10:11:52 INF] HTTP POST /api/v1/auth/refresh responded 200 in 15.3600 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UB:00000002","ConnectionId":"0HNL217K7J1UB"}
+[2026-04-24 10:19:13 INF] HTTP OPTIONS /api/v1/auth/users responded 204 in 0.1152 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UC:00000001","ConnectionId":"0HNL217K7J1UC"}
+[2026-04-24 10:19:13 INF] HTTP GET /api/v1/auth/users responded 200 in 8.1954 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UC:00000002","ConnectionId":"0HNL217K7J1UC"}
+[2026-04-24 10:25:56 INF] HTTP OPTIONS /api/v1/auth/register responded 204 in 0.0430 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UD:00000001","ConnectionId":"0HNL217K7J1UD"}
+[2026-04-24 10:25:57 INF] User smendez registered successfully {"EventId":{"Id":1001,"Name":"LogUserRegistered"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"b5bd43d2-aa16-4828-8de2-dae789710685","ActionName":"AuthService.Api.Controllers.AuthController.Register (AuthService.Api)","RequestId":"0HNL217K7J1UD:00000002","RequestPath":"/api/v1/auth/register","ConnectionId":"0HNL217K7J1UD"}
+[2026-04-24 10:25:57 INF] HTTP POST /api/v1/auth/register responded 201 in 1624.1289 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UD:00000002","ConnectionId":"0HNL217K7J1UD"}
+[2026-04-24 10:25:58 ERR] Failed executing DbCommand (3ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?', @p3='?', @p4='?', @p5='?', @p6='?' (DbType = DateTime), @p7='?', @p8='?', @p9='?', @p10='?' (DbType = DateTime), @p11='?', @p12='?', @p13='?', @p14='?' (DbType = DateTime), @p15='?', @p16='?', @p17='?', @p18='?', @p19='?', @p20='?', @p21='?' (DbType = DateTime), @p22='?', @p23='?' (DbType = DateTime), @p24='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO users (id, created_at, email, name, password, surname, updated_at, username)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7)
+RETURNING status;
+INSERT INTO user_emails (id, email_verification_token, email_verification_token_expiry, user_id)
+VALUES (@p8, @p9, @p10, @p11)
+RETURNING email_verified;
+INSERT INTO user_password_resets (id, password_reset_token, password_reset_token_expiry, user_id)
+VALUES (@p12, @p13, @p14, @p15);
+INSERT INTO user_profiles (id, phone, profile_picture, user_id)
+VALUES (@p16, @p17, @p18, @p19);
+INSERT INTO user_roles (id, created_at, role_id, updated_at, user_id)
+VALUES (@p20, @p21, @p22, @p23, @p24); {"EventId":{"Id":20102,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandError"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command","ActionId":"b5bd43d2-aa16-4828-8de2-dae789710685","ActionName":"AuthService.Api.Controllers.AuthController.Register (AuthService.Api)","RequestId":"0HNL217K7J1UE:00000001","RequestPath":"/api/v1/auth/register","ConnectionId":"0HNL217K7J1UE"}
+[2026-04-24 10:25:58 ERR] An exception occurred in the database while saving changes for context type 'AuthService.Persistence.Data.ApplicationDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Npgsql.PostgresException (0x80004005): 23505: duplicate key value violates unique constraint "ix_users_email"
+
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+  Exception data:
+    Severity: ERROR
+    SqlState: 23505
+    MessageText: duplicate key value violates unique constraint "ix_users_email"
+    Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+    SchemaName: public
+    TableName: users
+    ConstraintName: ix_users_email
+    File: nbtinsert.c
+    Line: 649
+    Routine: _bt_check_unique
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken) {"EventId":{"Id":10000,"Name":"Microsoft.EntityFrameworkCore.Update.SaveChangesFailed"},"SourceContext":"Microsoft.EntityFrameworkCore.Update","ActionId":"b5bd43d2-aa16-4828-8de2-dae789710685","ActionName":"AuthService.Api.Controllers.AuthController.Register (AuthService.Api)","RequestId":"0HNL217K7J1UE:00000001","RequestPath":"/api/v1/auth/register","ConnectionId":"0HNL217K7J1UE"}
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Npgsql.PostgresException (0x80004005): 23505: duplicate key value violates unique constraint "ix_users_email"
+
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+  Exception data:
+    Severity: ERROR
+    SqlState: 23505
+    MessageText: duplicate key value violates unique constraint "ix_users_email"
+    Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+    SchemaName: public
+    TableName: users
+    ConstraintName: ix_users_email
+    File: nbtinsert.c
+    Line: 649
+    Routine: _bt_check_unique
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+[2026-04-24 10:25:58 ERR] An unhandled exception occurred {"SourceContext":"AuthService.Api.Middlewares.GlobalExceptionMiddleware","RequestId":"0HNL217K7J1UE:00000001","RequestPath":"/api/v1/auth/register","ConnectionId":"0HNL217K7J1UE"}
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Npgsql.PostgresException (0x80004005): 23505: duplicate key value violates unique constraint "ix_users_email"
+
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+  Exception data:
+    Severity: ERROR
+    SqlState: 23505
+    MessageText: duplicate key value violates unique constraint "ix_users_email"
+    Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.
+    SchemaName: public
+    TableName: users
+    ConstraintName: ix_users_email
+    File: nbtinsert.c
+    Line: 649
+    Routine: _bt_check_unique
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at AuthService.Persistence.Repositories.UserRepository.CreateAsync(User user) in C:\Users\Informatica\Documents\IN6AM\KinalSports\authenthication-service\auth-service\src\AuthService.Persistence\Repositories\UserRepository.cs:line 84
+   at AuthService.Application.Services.AuthService.RegisterAsync(RegisterDto registerDto) in C:\Users\Informatica\Documents\IN6AM\KinalSports\authenthication-service\auth-service\src\AuthService.Application\Services\AuthService.cs:line 131
+   at AuthService.Api.Controllers.AuthController.Register(RegisterDto registerDto) in C:\Users\Informatica\Documents\IN6AM\KinalSports\authenthication-service\auth-service\src\AuthService.Api\Controllers\AuthController.cs:line 108
+   at lambda_method760(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at AuthService.Api.Middlewares.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in C:\Users\Informatica\Documents\IN6AM\KinalSports\authenthication-service\auth-service\src\AuthService.Api\Middlewares\GlobalExceptionMiddleware.cs:line 18
+[2026-04-24 10:25:58 ERR] HTTP POST /api/v1/auth/register responded 500 in 911.7050 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UE:00000001","ConnectionId":"0HNL217K7J1UE"}
+[2026-04-24 10:26:00 INF] Email sent successfully {"SourceContext":"AuthService.Application.Services.EmailService","ActionId":"b5bd43d2-aa16-4828-8de2-dae789710685","ActionName":"AuthService.Api.Controllers.AuthController.Register (AuthService.Api)","RequestId":"0HNL217K7J1UD:00000002","RequestPath":"/api/v1/auth/register","ConnectionId":"0HNL217K7J1UD"}
+[2026-04-24 10:26:00 INF] Email pipeline completed {"SourceContext":"AuthService.Application.Services.EmailService","ActionId":"b5bd43d2-aa16-4828-8de2-dae789710685","ActionName":"AuthService.Api.Controllers.AuthController.Register (AuthService.Api)","RequestId":"0HNL217K7J1UD:00000002","RequestPath":"/api/v1/auth/register","ConnectionId":"0HNL217K7J1UD"}
+[2026-04-24 10:26:00 INF] Email processed {"SourceContext":"AuthService.Application.Services.EmailService","ActionId":"b5bd43d2-aa16-4828-8de2-dae789710685","ActionName":"AuthService.Api.Controllers.AuthController.Register (AuthService.Api)","RequestId":"0HNL217K7J1UD:00000002","RequestPath":"/api/v1/auth/register","ConnectionId":"0HNL217K7J1UD"}
+[2026-04-24 10:26:00 INF] Verification email sent {"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"b5bd43d2-aa16-4828-8de2-dae789710685","ActionName":"AuthService.Api.Controllers.AuthController.Register (AuthService.Api)","RequestId":"0HNL217K7J1UD:00000002","RequestPath":"/api/v1/auth/register","ConnectionId":"0HNL217K7J1UD"}
+[2026-04-24 10:26:11 INF] HTTP GET /api/v1/auth/users responded 200 in 4.6737 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UE:00000002","ConnectionId":"0HNL217K7J1UE"}
+[2026-04-24 10:36:03 INF] HTTP OPTIONS /api/v1/auth/refresh responded 204 in 0.0550 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UF:00000001","ConnectionId":"0HNL217K7J1UF"}
+[2026-04-24 10:36:03 INF] HTTP POST /api/v1/auth/refresh responded 200 in 12.9044 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UF:00000002","ConnectionId":"0HNL217K7J1UF"}
+[2026-04-24 10:36:23 INF] HTTP OPTIONS /api/v1/auth/users responded 204 in 0.0397 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UF:00000003","ConnectionId":"0HNL217K7J1UF"}
+[2026-04-24 10:36:23 INF] HTTP GET /api/v1/auth/users responded 200 in 2.9333 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UF:00000004","ConnectionId":"0HNL217K7J1UF"}
+[2026-04-24 11:04:11 INF] HTTP OPTIONS /api/v1/auth/refresh responded 204 in 0.0534 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UG:00000001","ConnectionId":"0HNL217K7J1UG"}
+[2026-04-24 11:04:11 INF] HTTP POST /api/v1/auth/refresh responded 200 in 13.9204 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UG:00000002","ConnectionId":"0HNL217K7J1UG"}
+[2026-04-24 11:12:56 INF] HTTP OPTIONS /api/v1/auth/users responded 204 in 0.0441 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UH:00000001","ConnectionId":"0HNL217K7J1UH"}
+[2026-04-24 11:12:56 INF] HTTP GET /api/v1/auth/users responded 200 in 8.4643 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UH:00000002","ConnectionId":"0HNL217K7J1UH"}
+[2026-04-24 11:48:38 INF] HTTP OPTIONS /api/v1/auth/users responded 204 in 0.0630 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UI:00000001","ConnectionId":"0HNL217K7J1UI"}
+[2026-04-24 11:48:38 INF] HTTP GET /api/v1/auth/users responded 401 in 0.5649 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UI:00000002","ConnectionId":"0HNL217K7J1UI"}
+[2026-04-24 11:48:38 INF] HTTP OPTIONS /api/v1/auth/refresh responded 204 in 0.0637 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UI:00000003","ConnectionId":"0HNL217K7J1UI"}
+[2026-04-24 11:48:38 INF] HTTP POST /api/v1/auth/refresh responded 200 in 14.8728 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UI:00000004","ConnectionId":"0HNL217K7J1UI"}
+[2026-04-24 11:48:38 INF] HTTP GET /api/v1/auth/users responded 200 in 3.0832 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNL217K7J1UI:00000005","ConnectionId":"0HNL217K7J1UI"}
